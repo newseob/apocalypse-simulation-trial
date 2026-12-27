@@ -4,7 +4,7 @@
 
 <img src="images/cover.jpg" alt="아포칼립스 시뮬레이션 체험판" width="560">
 
-### [체험판 1.0.2 받기](https://github.com/newseob/apocalypse-simulation-trial/raw/main/apocalypse_simulation_trial_1.0.2.rbz)
+### [체험판 1.0.2 받기](https://github.com/newseob/apocalypse-simulation-trial/releases/download/v1.0.2/apocalypse_simulation_trial_1.0.2.rbz)
 
 ## 설치
 
